@@ -5,7 +5,7 @@ Automatizált dokumentum kitakarás BME-s pályázatokhoz.
 ## Futtatás
 
 ```
-python3 -m bmk [Dokumentum] [kitakaró_folyamat] [kimenet]
+uv run bmk <dokumentum> <kitakaró_folyamat> [kimenet]
 ```
 
 ## Támogatott dokumentum típusok
@@ -21,6 +21,7 @@ python3 -m bmk [Dokumentum] [kitakaró_folyamat] [kimenet]
 
 - Python 3.14
 - pymupdf
+- uv
 
 Ezen túl szkennelt dokumentumok feldolgozásához:
 
