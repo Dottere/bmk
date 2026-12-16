@@ -1,22 +1,25 @@
-'''
- This file is part of bmk.
+"""
+This file is part of bmk.
 
 bmk is free software: you can redistribute it and/or modify it under the terms
 of the GNU General Public License as published by the Free Software Foundation,
 either version 3 of the License, or (at your option) any later version.
 
 bmk is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY;
-without even the implied warranty of MERCHANTABILITY or
-FITNESS FOR A PARTICULAR PURPOSE.
-See the GNU General Public License for more details.
+without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR
+PURPOSE. See the GNU General Public License for more details.
 
 You should have received a copy of the GNU General Public License along with bmk.
 If not, see <https://www.gnu.org/licenses/>.
-'''
+"""
 
 import re
+from typing import Final
 
-GENERIC_SPENDING_PATTERN: re.Pattern[str] = re.compile(r'\-[0-9]{1,3}(?:\.[0-9]{3})*,\d{2}') #-YYYY-MM-DD
-DATE_PATTERN: re.Pattern[str] = re.compile(r'[0-9]{4}\.[0-9]{2}\.[0-9]{2}')
-MONTH_DAY_PATTERN: re.Pattern[str] = re.compile(r'[0-9]{2}\/[0-9]{2}') # same with the normal date pattern
-
+GENERIC_SPENDING_PATTERN: Final[re.Pattern[str]] = re.compile(
+    r"\-[0-9]{1,3}(?:\.[0-9]{3})*,\d{2}"
+)  # -YYYY-MM-DD
+DATE_PATTERN: Final[re.Pattern[str]] = re.compile(r"[0-9]{4}\.[0-9]{2}\.[0-9]{2}")
+MONTH_DAY_PATTERN: Final[re.Pattern[str]] = re.compile(
+    r"[0-9]{2}\/[0-9]{2}"
+)  # same with the normal date pattern
